@@ -1,10 +1,20 @@
 {
   "name": "veil",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Masks your secrets before the model sees them: the real values from your secret files plus gitleaks patterns, restored only inside file edits.",
-  "author": { "name": "gamaro7", "url": "https://github.com/gamaro7" },
+  "author": {
+    "name": "gamaro7",
+    "url": "https://github.com/gamaro7"
+  },
   "homepage": "https://github.com/gamaro7/veil",
   "repository": "https://github.com/gamaro7/veil",
   "license": "MIT",
-  "keywords": ["security", "secrets", "masking", "redaction", "privacy", "gitleaks"]
+  "keywords": [
+    "security",
+    "secrets",
+    "masking",
+    "redaction",
+    "privacy",
+    "gitleaks"
+  ]
 }
