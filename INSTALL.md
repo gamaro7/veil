@@ -39,6 +39,14 @@ claude plugin update veil@veil
 
 To update without thinking about it, open `/plugin`, go to **Marketplaces**, select `veil` and choose **Enable auto-update**.
 
+If adding `gamaro7/veil` or running `veil init` refuses because a marketplace named `veil` is already added from another source, replace it:
+
+```sh
+claude plugin marketplace remove veil
+claude plugin marketplace add gamaro7/veil
+claude plugin install veil@veil
+```
+
 ### Uninstall
 
 ```sh
@@ -87,6 +95,8 @@ Every release build carries a GitHub build attestation. To confirm a binary was 
 ```sh
 gh attestation verify ~/.local/bin/veil --repo gamaro7/veil --signer-workflow gamaro7/veil/.github/workflows/release.yml
 ```
+
+Builds of v0.2.6 and earlier can't be verified this way. Releases after v0.2.6 are attested as `gamaro7/veil`.
 
 You can also download a build from the [releases page](https://github.com/gamaro7/veil/releases) yourself (then `chmod +x` it, and on macOS `xattr -d com.apple.quarantine` it, since the build is only ad-hoc signed), or run veil from a clone with Node 22.18 or later:
 
