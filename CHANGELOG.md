@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7](https://github.com/gamaro7/veil/compare/v0.2.6...v0.2.7) (2026-12-21)
+
+
+### Documentation
+
+* say how to replace a conflicting veil marketplace, which builds can be verified, and test that every doc links one repository ([b4e61ff](https://github.com/gamaro7/veil/commit/b4e61ff7a3fd67a9130bef62ae38281a6dbba689))
+
 ## [0.2.6](https://github.com/gamaro7/veil/compare/v0.2.5...v0.2.6) (2026-11-03)
 
 
