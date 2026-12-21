@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.7](https://github.com/gamaro7/veil/compare/v0.2.6...v0.2.7) (2026-12-21)
+
+
+### Bug Fixes
+
+* install, update and verify veil from its new home, gamaro7/veil ([671d360](https://github.com/gamaro7/veil/commit/671d360e0f0e5e9c9fe72b95f30c0370eef6a0b9))
+
+
+### Documentation
+
+* describe veil's move without naming its previous owner ([3e56c35](https://github.com/gamaro7/veil/commit/3e56c351af285b72a0a98a71212be5aee96020fc))
+
 ## [0.2.6](https://github.com/gamaro7/veil/compare/v0.2.5...v0.2.6) (2026-11-03)
 
 
