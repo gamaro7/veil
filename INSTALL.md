@@ -39,7 +39,7 @@ claude plugin update veil@veil
 
 To update without thinking about it, open `/plugin`, go to **Marketplaces**, select `veil` and choose **Enable auto-update**.
 
-veil's repository moved from `gamaro7/veil` to `gamaro7/veil`. A marketplace added under the old name reaches veil only through GitHub's redirect, which lasts only until someone else creates a repository under that name, and adding `gamaro7/veil` or running `veil init` refuses while it is there. Move it to the new name now:
+veil's repository moved to `gamaro7/veil`. A marketplace added before the move reaches veil only through GitHub's redirect, which lasts only until someone else creates a repository under that name, and adding `gamaro7/veil` or running `veil init` refuses while it is there. Move it to the new name now:
 
 ```sh
 claude plugin marketplace remove veil
@@ -96,7 +96,7 @@ Every release build carries a GitHub build attestation. To confirm a binary was 
 gh attestation verify ~/.local/bin/veil --repo gamaro7/veil --signer-workflow gamaro7/veil/.github/workflows/release.yml
 ```
 
-Builds of v0.2.6 and earlier were made before the move: their attestations name `gamaro7/veil`, so this check fails for them, and their `veil init` downloads from that name. Releases after v0.2.6 are attested as `gamaro7/veil`.
+Builds of v0.2.6 and earlier were made before the move: their attestations name the previous repository, so this check fails for them, and their `veil init` downloads from there. Releases after v0.2.6 are attested as `gamaro7/veil`.
 
 You can also download a build from the [releases page](https://github.com/gamaro7/veil/releases) yourself (then `chmod +x` it, and on macOS `xattr -d com.apple.quarantine` it, since the build is only ad-hoc signed), or run veil from a clone with Node 22.18 or later:
 

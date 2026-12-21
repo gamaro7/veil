@@ -143,21 +143,11 @@ describe('the GitHub home', () => {
     for (const url of [plugin.homepage, plugin.repository]) assert.equal(url, pkg.homepage)
   })
 
-  it('is where veil is installed, updated, verified and linked from, and the old name appears only where INSTALL.md says veil moved', () => {
-    const moved = doc['INSTALL.md']!.match(/repository moved from `([\w-]+)\/veil` to `([\w-]+)\/veil`/)
-    assert.equal(moved?.[2], owner)
-    const previous = moved?.[1]
-    assert.ok(previous !== undefined && previous !== owner)
-    const old: string[] = []
+  it('is where veil is installed, updated, verified and linked from, under one owner only', () => {
     for (const path of new Set([...DOCS, ...linked, ...github])) {
       const found = slugs(doc[path] ?? read(path))
       if (linked.includes(path)) assert.ok(found.length > 0, path)
-      for (const slug of found) {
-        if (slug === owner) continue
-        assert.equal(slug, previous, path)
-        old.push(path)
-      }
+      for (const slug of found) assert.equal(slug, owner, path)
     }
-    assert.deepEqual(old, ['INSTALL.md', 'INSTALL.md'])
   })
 })
